@@ -152,7 +152,7 @@
   <meta itemprop="name" content="Shortcuts">
 <meta itemprop="description" content="Shortcuts Setup core keymaps newest oldest description jk &lt;ESC&gt; Exit insert mode with jk &lt;leader&gt;nh :noh1&lt;CR&gt; Clear search highlights &lt;leader&gt;&#43; &lt;C-a&gt; Increment number &lt;leader&gt;- &lt;C-x&gt; Decrement number &lt;leader&gt;sv &lt;C-w&gt;v Split window vertically &lt;leader&gt;sh &lt;C-w&gt;s Split window horizontally &lt;leader&gt;se &lt;C-w&gt;= Make splits equal size &lt;leader&gt;sx &lt;cmd&gt;close&lt;CR&gt; Close current split &lt;leader&gt;to &lt;cmd&gt;tabnew&lt;CR&gt; Open new tab &lt;leader&gt;tx &lt;cmd&gt;tabclose&lt;CR&gt; Open current tab &lt;leader&gt;tn &lt;cmd&gt;tabn&lt;CR&gt; Open nex tab &lt;leader&gt;tp &lt;cmd&gt;tabp&lt;CR&gt; Open previous tab &lt;leader&gt;tf &lt;cmd&gt;tabnew %&lt;CR&gt; Open current buffer in new tab Setup nvim-tree file explorer newest oldest description &lt;leader&gt;ee &lt;cmd&gt;NvimTreeToggle&lt;CR&gt; Toggle file explorer &lt;leader&gt;ef &lt;cmd&gt;NvimTreeFindFileToggle&lt;CR&gt; Toggle file explorer on current file &lt;leader&gt;ec &lt;cmd&gt;NvimTreeCollapse&lt;CR&gt; Collapse file explorer &lt;leader&gt;er &lt;cmd&gt;NvimTreeRefresh&lt;CR&gt; Refresh file exlorer Setup telescope fuzzy finder newest oldest description &lt;leader&gt;ff &lt;cmd&gt;Telescope find_files&lt;CR&gt; Fuzzy find files in cwd &lt;leader&gt;fr &lt;cmd&gt;Telescope oldfiles&lt;CR&gt; Fuzzy find recent files &lt;leader&gt;fs &lt;cmd&gt;Telescope live_grep&lt;CR&gt; Find string in cwd &lt;leader&gt;fc &lt;cmd&gt;Telescope grep_string&lt;CR&gt; Find string under cursor in cwd &lt;leader&gt;ft &lt;cmd&gt;TodoTelescope&lt;CR&gt; Find todos Setup automated session manager newest oldest description &lt;leader&gt;wr &lt;cmd&gt;SessionRestore&lt;CR&gt; Restore session for cwd &lt;leader&gt;ws &lt;cmd&gt;SessionSave&lt;CR&gt; Save session for auto session root dir Setup vim-maximizer newest oldest description &lt;leader&gt;sm &lt;cmd&gt;MaximizerToggle&lt;CR&gt; Maximize/minimize a split Setup commenting plugin shortcut description &lt;C-space&gt; Start to mark the text :InspectTree Start highlight &lt;leader&gt;gcc Comment a line &lt;leader&gt;gcG Comment all document &lt;leader&gt;gc_number Commnet number of lines Setup substitution plugin shortcut description NORMAL - s Substitute with motion NORMAL - ss Substitute line NORMAL - S Substitute to end of line VISUAL - s Substitute in visual mode LSP Shortcuts Code Navigation shorcut description gR Show LSP references gD Go to declaration gd Go to definition gi Show LSP implementations gt Show LSP type definitions K Show documentation for the symbol under the cursor Code Actions &amp; Refactoring shortcuts description &lt;leader&gt;ca Show available code actions &lt;leader&gt;rn Smart rename symbol Diagnostics shortcuts description &lt;leader&gt;D Show buffer diagnostics &lt;leader&gt;d Show line diagnostics [d Go to previous diagnostics ]d Go to next diagnostics LSP Management shortcuts description &lt;leader&gt;rs Restart LSP server Setup trouble."><meta itemprop="datePublished" content="2026-11-14T17:50:24-06:00" />
 <meta itemprop="dateModified" content="2026-11-14T17:50:24-06:00" />
-<meta itemprop="wordCount" content="571">
+<meta itemprop="wordCount" content="717">
 <meta itemprop="keywords" content="" />
   
   <meta name="twitter:card" content="summary"/>
@@ -930,6 +930,104 @@
 <tr>
 <td>ctrl + alt - r</td>
 <td>restart-service</td>
+</tr>
+</tbody>
+</table>
+<h2 id="fzf-command-line-fuzzy-finder">fzf (command line fuzzy finder)</h2>
+<table>
+<thead>
+<tr>
+<th>keybind</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ctrl-t</td>
+<td>look to files and directories</td>
+</tr>
+<tr>
+<td>ctrl-r</td>
+<td>look through command history</td>
+</tr>
+<tr>
+<td>Tab</td>
+<td>mark a result</td>
+</tr>
+<tr>
+<td>shift + tab</td>
+<td>unmark a result</td>
+</tr>
+<tr>
+<td>cd **tab</td>
+<td>open up fzf to find directory</td>
+</tr>
+<tr>
+<td>export **tab</td>
+<td>look for env variable to export</td>
+</tr>
+<tr>
+<td>unset **tab</td>
+<td>look for env variable to unset</td>
+</tr>
+<tr>
+<td>unalias **tab</td>
+<td>look for alias to unalias</td>
+</tr>
+<tr>
+<td>ssh **tab</td>
+<td>look for recently visited host names</td>
+</tr>
+<tr>
+<td>kill -9 **tab</td>
+<td>look for files &amp; directories to complete command</td>
+</tr>
+</tbody>
+</table>
+<h2 id="setup-fzf-git">Setup fzf-git</h2>
+<table>
+<thead>
+<tr>
+<th>keybind</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ctrl-gf</td>
+<td>look for git files with fzf</td>
+</tr>
+<tr>
+<td>ctrl-gb</td>
+<td>look for git branches with fzf</td>
+</tr>
+<tr>
+<td>ctrl-gt</td>
+<td>look for git tags with fzf</td>
+</tr>
+<tr>
+<td>ctrl-gr</td>
+<td>look for git remotes with fzf</td>
+</tr>
+<tr>
+<td>ctrl-gh</td>
+<td>look for git commit hashes with fzf</td>
+</tr>
+<tr>
+<td>ctrl-gs</td>
+<td>look for git stashes with fzf</td>
+</tr>
+<tr>
+<td>ctrl-gl</td>
+<td>look for git reflogs with fzf</td>
+</tr>
+<tr>
+<td>ctrl-gw</td>
+<td>look for git worktrees with fzf</td>
+</tr>
+<tr>
+<td>ctrl-ge</td>
+<td>look for git for-each-ref with fzf</td>
 </tr>
 </tbody>
 </table>
