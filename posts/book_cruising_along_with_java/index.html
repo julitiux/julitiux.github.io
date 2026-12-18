@@ -152,7 +152,7 @@
   <meta itemprop="name" content="Cruising Along With Java">
 <meta itemprop="description" content="Chapter 1 - The Evolution of Java Recent Changes to Java 8 Functional programming capabilities 9 Modularization 10 Local variable inference 11 Local variable syntax for lambda parameters 14 switch expression 15 Text blocks 16 Pattern matching for instance Records 17 Sealed classes 21 Pattern matching for switch Record patterns 22 Unnamed Variables and Patterns 24 Stream Gatherers Chapter 2 - Using Type Inference Generics and Type Witness typeinference/vsca/GenericsTypeInference.java List&lt;String&gt; justOne = Collections."><meta itemprop="datePublished" content="2026-08-28T22:15:15-06:00" />
 <meta itemprop="dateModified" content="2026-08-28T22:15:15-06:00" />
-<meta itemprop="wordCount" content="2972">
+<meta itemprop="wordCount" content="5222">
 <meta itemprop="keywords" content="" />
   
   <meta name="twitter:card" content="summary"/>
@@ -431,7 +431,7 @@
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">//var var = &#34;please don&#39;t&#34;; //Also possible, buy avoid
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
 </span></span><span style="display:flex;"><span>System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>var<span style="color:#f92672">);</span> <span style="color:#75715e">//prints: please don&#39;t
-</span></span></span></code></pre></div><h1 id="reducing-clutter-with-text-blocks">Reducing Clutter with Text Blocks</h1>
+</span></span></span></code></pre></div><h1 id="chapter-3---reducing-clutter-with-text-blocks">Chapter 3 - Reducing Clutter with Text Blocks</h1>
 <h2 id="from-noisy-to-nice">From Noisy to Nice</h2>
 <h3 id="textblocksvscacreatemessagejava">textblocks/vsca/CreateMessage.java</h3>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> String <span style="color:#a6e22e">createMessage</span><span style="color:#f92672">()</span> <span style="color:#f92672">{</span>
@@ -642,7 +642,7 @@ link\nat https://www.example.com.\n
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74">      %s
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    ]
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74">  }&#34;&#34;&#34;</span><span style="color:#f92672">.</span><span style="color:#a6e22e">formatted</span><span style="color:#f92672">(</span>childElements<span style="color:#f92672">);</span>
-</span></span></code></pre></div><h1 id="chapter-4-programming-with-records">Chapter 4 Programming with Records</h1>
+</span></span></code></pre></div><h1 id="chapter-4---programming-with-records">Chapter 4 - Programming with Records</h1>
 <h2 id="from-verbose-to-succinct">From Verbose to Succinct</h2>
 <h3 id="the-old-way">The old way</h3>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Location</span> <span style="color:#f92672">{</span>
@@ -821,7 +821,7 @@ Let&rsquo;s recap what we&rsquo;ve done. You may write a compact constructor or 
 </span></span><span style="display:flex;"><span>    <span style="color:#f92672">.</span><span style="color:#a6e22e">filter</span><span style="color:#f92672">(</span>stock <span style="color:#f92672">-&gt;</span> stock<span style="color:#f92672">.</span><span style="color:#a6e22e">price</span><span style="color:#f92672">()</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">500</span><span style="color:#f92672">)</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#f92672">.</span><span style="color:#a6e22e">forEach</span><span style="color:#f92672">(</span>System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">::</span>println<span style="color:#f92672">);</span>
 </span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
-</span></span></code></pre></div><h1 id="designing-with-sealed-classes-and-interfaces">Designing with Sealed Classes and Interfaces</h1>
+</span></span></code></pre></div><h1 id="chapter-5---designing-with-sealed-classes-and-interfaces">Chapter 5 - Designing with Sealed Classes and Interfaces</h1>
 <p>To facilitate such requirements Java has evolved to include sealed classes and sealed interfaces. An interface or a class marked as sealed clearly specifies what can be implemented or extended from it. This provided a way to close the hierarchy with only the desired memebers. Any attempt to extend the hierarchy further will result in a compilation error.</p>
 <h2 id="need-for-a-closed-hierarchy">Need for a Closed Hierarchy</h2>
 <p>Like seaed classes, enums also provide the capability to create a closed hierarchy. &ldquo;Should we choose an enum or sealed classes?&rdquo; is a reasonable question.</p>
@@ -953,7 +953,7 @@ Let&rsquo;s recap what we&rsquo;ve done. You may write a compact constructor or 
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">LaughterPower</span> <span style="color:#66d9ef">implements</span> ExperimentalPower <span style="color:#f92672">{</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">drawEnergy</span><span style="color:#f92672">()</span> <span style="color:#f92672">{}</span>
 </span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
-</span></span></code></pre></div><h1 id="switching-to-switch-expression">Switching to Switch Expression</h1>
+</span></span></code></pre></div><h1 id="chapter-6---switching-to-switch-expression">Chapter 6 - Switching to Switch Expression</h1>
 <h2 id="from-statements-to-expressions">From Statements to Expressions</h2>
 <h3 id="switchvscagradejava">switch/vsca/Grade.java</h3>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Grade</span> <span style="color:#f92672">{</span>
@@ -1101,7 +1101,610 @@ Let&rsquo;s recap what we&rsquo;ve done. You may write a compact constructor or 
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> FIVE <span style="color:#f92672">-&gt;</span> <span style="color:#ae81ff">5</span><span style="color:#f92672">;</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> SIX <span style="color:#f92672">-&gt;</span> <span style="color:#ae81ff">50</span><span style="color:#f92672">;</span>
 </span></span><span style="display:flex;"><span><span style="color:#f92672">};</span>
-</span></span></code></pre></div></section>
+</span></span></code></pre></div><h1 id="chapter-7---using-powerful-patter-matching">Chapter 7 - Using Powerful Patter Matching</h1>
+<h2 id="patter-matching-with-instanceof">PAtter Matching with instanceof</h2>
+<h3 id="patternvscacheckblankjava">pattern/vsca/CheckBlank.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">process</span><span style="color:#f92672">(</span>CharSequence data<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span><span style="color:#f92672">(</span>data <span style="color:#66d9ef">instanceof</span> String<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;The data is blank?: &#34;</span> <span style="color:#f92672">+</span> data<span style="color:#f92672">.</span><span style="color:#a6e22e">isBlank</span><span style="color:#f92672">());</span> <span style="color:#75715e">//ERROR
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">if</span><span style="color:#f92672">(</span>data <span style="color:#66d9ef">instanceof</span> String<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  String str <span style="color:#f92672">=</span> <span style="color:#f92672">(</span>String<span style="color:#f92672">)</span> data<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;The data is blank?: &#34;</span> <span style="color:#f92672">+</span> data<span style="color:#f92672">.</span><span style="color:#a6e22e">isBlank</span><span style="color:#f92672">());</span> <span style="color:#75715e">// NO ERROR :)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">if</span><span style="color:#f92672">(</span>data <span style="color:#66d9ef">instanceof</span> String str<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;The data is blank?: &#34;</span> <span style="color:#f92672">+</span> data<span style="color:#f92672">.</span><span style="color:#a6e22e">isBlank</span><span style="color:#f92672">());</span> <span style="color:#75715e">// BETTER :D
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> String <span style="color:#a6e22e">stringAndNotEmpty</span><span style="color:#f92672">(</span>CharSequence data<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> data <span style="color:#66d9ef">instanceof</span> String str <span style="color:#f92672">&amp;&amp;</span> <span style="color:#f92672">!</span>str<span style="color:#f92672">.</span><span style="color:#a6e22e">isBlank</span><span style="color:#f92672">()</span> <span style="color:#f92672">?</span> <span style="color:#e6db74">&#34;yep&#34;</span> <span style="color:#f92672">:</span> <span style="color:#e6db74">&#34;nope&#34;</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="using-type-matching">Using Type Matching</h2>
+<h3 id="patternvscatradejava">pattern/vsca/Trade.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">Trade</span> <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><h3 id="patternvscabuyjava">pattern/vsca/Buy.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> record <span style="color:#a6e22e">Buy</span><span style="color:#f92672">(</span>String ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> quantity<span style="color:#f92672">)</span> <span style="color:#66d9ef">implements</span> Trade <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><h3 id="patternvscaselljava">pattern/vsca/Sell.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> record <span style="color:#a6e22e">Sell</span><span style="color:#f92672">(</span>String ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> quantity<span style="color:#f92672">)</span> <span style="color:#66d9ef">implements</span> Trade <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><h3 id="patternvscatradingexceptionjava">pattern/vsca/TradingException.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">TradingException</span> <span style="color:#66d9ef">extends</span> RuntimeException <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#a6e22e">TradingException</span><span style="color:#f92672">(</span>String message<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">super</span><span style="color:#f92672">(</span>message<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="patternvscaprocesstradejava">pattern/vsca/ProcessTrade.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">ProcessTrade</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">performPurchase</span><span style="color:#f92672">(</span>String ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> quantity<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;performing a purchase operation for &#34;</span> <span style="color:#f92672">+</span> ticker<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">true</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">performSell</span><span style="color:#f92672">(</span>String ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> quantity<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;performing a sell operation for &#34;</span> <span style="color:#f92672">+</span> ticker<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">true</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="patternvscaprocesstradejava-1">pattern/vsca/ProcessTrade.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">default</span> <span style="color:#f92672">-&gt;</span> thrown <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">TradingException</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="pattervscaprocesstradejava">patter/vsca/ProcessTrade.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">main</span><span style="color:#f92672">(</span>String<span style="color:#f92672">[]</span> args<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>processTrade<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Buy<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;GOOG&#34;</span><span style="color:#f92672">,</span> <span style="color:#ae81ff">1000</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>processTrade<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Sell<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;TSLA&#34;</span><span style="color:#f92672">,</span> <span style="color:#ae81ff">500</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>processTrade<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Buy<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;AAPL&#34;</span><span style="color:#f92672">,</span> <span style="color:#ae81ff">1000</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>processTrade<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Sell<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;AMZN&#34;</span><span style="color:#f92672">,</span> <span style="color:#ae81ff">2000</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="patternvscaprocesstradejava-2">pattern/vsca/ProcessTrade.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> Buy buy<span style="color:#f92672">:</span> <span style="color:#66d9ef">return</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> Sell sell<span style="color:#f92672">:</span> <span style="color:#66d9ef">return</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">default</span><span style="color:#f92672">:</span> thrown <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">TradingException</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="patternvscaprocesstradejava-3">pattern/vsca/ProcessTrade.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> Trade unexpected <span style="color:#f92672">-&gt;</span> thrown <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">TradingException</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="matching-null">Matching null</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">default</span><span style="color:#f92672">:</span> thrown <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">TradingException</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><p>Let&rsquo;s call this method with argument instead of a valid instance of Buy or Sell</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">try</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>processTrade<span style="color:#f92672">(</span><span style="color:#66d9ef">null</span><span style="color:#f92672">));</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span> <span style="color:#66d9ef">catch</span><span style="color:#f92672">(</span>Exception ex<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>ex<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> <span style="color:#66d9ef">null</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;null is a smell&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">throw</span> <span style="color:#66d9ef">new</span> TradingException<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;trade was null !!!&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">default</span> <span style="color:#f92672">-&gt;</span> thrown <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">TradingException</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> <span style="color:#66d9ef">null</span><span style="color:#f92672">,</span> <span style="color:#66d9ef">default</span> <span style="color:#f92672">-&gt;</span> thrown <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">TradingException</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="guarded-patterns">Guarded patterns</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy when buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">()</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">5000</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      generateAuditEventFor<span style="color:#f92672">(</span>buy<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>      yield <span style="color:#a6e22e">performPurchase</span><span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Trade unexpected <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">throw</span> <span style="color:#66d9ef">new</span> TradingException<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">System.out.println(new Buy(&#34;GOOG&#34;, 5001));
+System.out.println(new Sell(&#34;TSLA&#34;, 1000));
+</code></pre><pre tabindex="0"><code class="language-terminal" data-lang="terminal">Audit request generated for Buy[ticker=GOOG, quantity=5001]
+performing a purchase operation for GOOG
+true
+performing a sell operation for TSLA
+true
+</code></pre><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy when buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">()</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">5000</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      generateAuditEventFor<span style="color:#f92672">(</span>buy<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>      yield <span style="color:#a6e22e">performPurchase</span><span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell when sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">()</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">500</span> <span style="color:#f92672">&amp;&amp;</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">().</span><span style="color:#a6e22e">equals</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;TSLA&#34;</span><span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      generateAuditEventFor<span style="color:#f92672">(</span>sell<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>      yield <span style="color:#a6e22e">performSell</span><span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Trade unexpected <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">throw</span> <span style="color:#66d9ef">new</span> TradingException<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">Audit request generated for Buy[ticker=GOOG, quantity=5001]
+performing a purchase operation for GOOG
+true
+Audit request generated for Sell[ticker=TSLA, quantity=1000]
+performing a sell operation for TSLA
+true
+</code></pre><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> statci <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">precessTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy when buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">()</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">5000</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      generateAuditEventFor<span style="color:#f92672">(</span>buy<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>      yield <span style="color:#a6e22e">performPurchase</span><span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell when sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">()</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">500</span> <span style="color:#f92672">&amp;&amp;</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">().</span><span style="color:#a6e22e">equals</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;TSLA&#34;</span><span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      generateAuditEventFor<span style="color:#f92672">(</span>sell<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>      yield <span style="color:#a6e22e">performSell</span><span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Trade unexpected <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">throw</span> <span style="color:#66d9ef">new</span> TradingException<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">Audit request generated for Buy[ticker=GOOG, quantity=5001]
+performing a purchase operation for GOOG
+true
+Audit request generated for Sell[ticker=TSLA, quantity=1000]
+performing a sell operation for TSLA
+true
+</code></pre><h2 id="dominance-check">Dominance Check</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">//ERROR
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">case</span> Trade unexpected <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">throw</span> <span style="color:#66d9ef">new</span> TradingException<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invalid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">error: this case label is dominated by a preceding case label
+       case Sell sell -&gt; performSell(sell.ticker(), sell.quantity());
+</code></pre><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">//ERROR
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy when buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">()</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">5000</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      generateAuditEventFor<span style="color:#f92672">(</span>buy<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>      yield <span style="color:#a6e22e">performPurchase</span><span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Trade unexpected <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">throw</span> <span style="color:#66d9ef">new</span> TradingException<span style="color:#f92672">(</span><span style="color:#e6db74">&#34;invelid trade&#34;</span><span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">error: this case label is dominated by a preceding case label
+       case Buy buy when buy.quantity() &gt; 5000 -&gt; {
+</code></pre><h2 id="completeness-check">Completeness Check</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">error: the switch expression does not cover all possible input values
+       return switch(trade) {
+</code></pre><h2 id="completeness-check-and-sealed-classesinterfaces">Completeness Check and Sealed Classes/Interfaces</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> sealed <span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">Trade</span> permits Buy<span style="color:#f92672">,</span> Sell <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">processTrade</span><span style="color:#f92672">(</span>Trade trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">performing a purchase operation for GOOG
+true
+performing a sell operation for TSLA
+true
+performing a purchase operation for AAPL
+true
+performing a sell operation for AMZN
+true
+</code></pre><h2 id="deciding-to-use-default-or-not">Deciding to Use default or Not</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> sealed <span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">TimeOfDay</span> <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">final</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Day</span> <span style="color:#66d9ef">implements</span> TimeOfDay <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">final</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Night</span> <span style="color:#66d9ef">implements</span> TimeOfDay <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">ProcessTimeOfDay</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> String <span style="color:#a6e22e">greet</span><span style="color:#f92672">(</span>TimeOfDay timeOfDay<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>timeOfDay<span style="color:#f92672">){</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">case</span> Day day <span style="color:#f92672">-&gt;</span> <span style="color:#e6db74">&#34;good day&#34;</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">case</span> Night night <span style="color:#f92672">-&gt;</span> <span style="color:#e6db74">&#34;good night&#34;</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Exercise</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">main</span><span style="color:#f92672">(</span>String<span style="color:#f92672">[]</span> args<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">try</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">for</span><span style="color:#f92672">(</span>var subClasses <span style="color:#f92672">:</span> TimeOfDay<span style="color:#f92672">.</span><span style="color:#a6e22e">class</span><span style="color:#f92672">.</span><span style="color:#a6e22e">getPermittedSubclasses</span><span style="color:#f92672">())</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>        var instance <span style="color:#f92672">=</span> <span style="color:#f92672">(</span>TimeOfDay<span style="color:#f92672">)</span> subClasses<span style="color:#f92672">.</span><span style="color:#a6e22e">getDeclaredConstructor</span><span style="color:#f92672">().</span><span style="color:#a6e22e">newInstance</span><span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span>        System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>ProcessTimeOfDay<span style="color:#f92672">.</span><span style="color:#a6e22e">greet</span><span style="color:#f92672">(</span>instance<span style="color:#f92672">));</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span> <span style="color:#66d9ef">catch</span><span style="color:#f92672">(</span>Exception ex<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      Syste<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>ex<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">final</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Dawn</span> Implements TimeOfDay <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">good day
+good night
+java.lang.MatchException
+</code></pre><h2 id="pattern-matching-primitice-types">Pattern Matching Primitice Types</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> max <span style="color:#f92672">=</span> <span style="color:#ae81ff">1000</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">double</span> radium226HalfLifeYears <span style="color:#f92672">=</span> <span style="color:#ae81ff">1600.00</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">double</span> radium228HalfLifeYears <span style="color:#f92672">=</span> <span style="color:#ae81ff">6.70</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>doble ageOfUniverse <span style="color:#f92672">=</span> <span style="color:#ae81ff">13_700_000_000.00</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>var isTrue <span style="color:#f92672">=</span> max <span style="color:#66d9ef">instanceof</span> <span style="color:#66d9ef">double</span><span style="color:#f92672">;</span> <span style="color:#75715e">//unconditional (compile time)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>var isAlsoTrue <span style="color:#f92672">=</span> radium226HalfLifeYear <span style="color:#66d9ef">instanceof</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">;</span> <span style="color:#75715e">//exact (runtime)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>var isFalse <span style="color:#f92672">=</span> radium228HalfLifeYears <span style="color:#66d9ef">instanceof</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">;</span> <span style="color:#75715e">//not exact (runtime)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>var isAlsoFalse <span style="color:#f92672">=</span> ageOfUniverse <span style="color:#66d9ef">instanceof</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">;</span> <span style="color:#75715e">//not exact (runtime)
+</span></span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>record <span style="color:#a6e22e">Tire</span><span style="color:#f92672">(</span><span style="color:#66d9ef">double</span> pressure<span style="color:#f92672">)</span> <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> TirePressureCheck <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">main</span><span style="color:#f92672">(</span>String<span style="color:#f92672">[]</span> args<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>checkPressure<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Tire<span style="color:#f92672">(</span><span style="color:#ae81ff">30.25</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>checkPressure<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Tire<span style="color:#f92672">(</span><span style="color:#ae81ff">30.0</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>checkPressure<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Tire<span style="color:#f92672">(</span><span style="color:#ae81ff">32.0</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>checkPressure<span style="color:#f92672">(</span><span style="color:#66d9ef">new</span> Tire<span style="color:#f92672">(</span><span style="color:#ae81ff">33.9</span><span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#75715e">//method of TirePressureCheck
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> String <span style="color:#a6e22e">checkPressure</span><span style="color:#f92672">(</span>Tire tire<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  var recommendation <span style="color:#f92672">=</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>tire<span style="color:#f92672">.</span><span style="color:#a6e22e">pressure</span><span style="color:#f92672">())</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> <span style="color:#66d9ef">int</span> i when i <span style="color:#f92672">==</span> <span style="color:#ae81ff">32</span> <span style="color:#f92672">-&gt;</span> <span style="color:#e6db74">&#34;tire looks good&#34;</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> <span style="color:#66d9ef">double</span> d when i <span style="color:#f92672">==</span> <span style="color:#ae81ff">32</span> <span style="color:#f92672">-&gt;</span> <span style="color:#e6db74">&#34;deflate tire a little&#34;</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> <span style="color:#66d9ef">double</span> d <span style="color:#f92672">-&gt;</span> <span style="color:#e6db74">&#34;tire needs more air&#34;</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#e6db74">&#34;%.2f PSI, %s&#34;</span><span style="color:#f92672">.</span><span style="color:#a6e22e">formatted</span><span style="color:#f92672">(</span>tire<span style="color:#f92672">.</span><span style="color:#a6e22e">pressure</span><span style="color:#f92672">(),</span> recommendation<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">30.25 PSI, tire needs more air
+30.00 PSI, tire needs more air
+32.00 PSI, tire looks good
+33.90 PSI, deflate tire a little
+</code></pre><h2 id="destructuring-records-when-pattern-matching">Destructuring Records When Pattern Matching</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> processTrade <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy buy <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>buy<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> buy<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell sell <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>sell<span style="color:#f92672">.</span><span style="color:#a6e22e">ticker</span><span style="color:#f92672">(),</span> sell<span style="color:#f92672">.</span><span style="color:#a6e22e">quantity</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> processTrade <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy<span style="color:#f92672">(</span>String ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> count<span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>ticker<span style="color:#f92672">,</span> quantity<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell<span style="color:#f92672">(</span>String ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> count<span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>ticker<span style="color:#f92672">,</span> quantity<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="type-inference-with-destructuring-records">Type Inference with Destructuring Records</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> processTrade <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">switch</span><span style="color:#f92672">(</span>trade<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Buy<span style="color:#f92672">(</span>var ticker<span style="color:#f92672">,</span> var count<span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> performPurchase<span style="color:#f92672">(</span>ticker<span style="color:#f92672">,</span> quantity<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">case</span> Sell<span style="color:#f92672">(</span>String ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> count<span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> performSell<span style="color:#f92672">(</span>ticker<span style="color:#f92672">,</span> quantity<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">};</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="unamed-variables-in-pattern-matching">Unamed Variables in Pattern Matching</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">case</span> Buy<span style="color:#f92672">(</span>var ticker<span style="color:#f92672">,</span> var count<span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Buying &#34;</span> <span style="color:#f92672">+</span> ticker<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  yield <span style="color:#66d9ef">true</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">case</span> Buy<span style="color:#f92672">(</span>var ticker<span style="color:#f92672">,</span> var _<span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Buying &#34;</span> <span style="color:#f92672">+</span> ticker<span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>  yield <span style="color:#66d9ef">true</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">case</span> DoubleTrade<span style="color:#f92672">(</span>Buy<span style="color:#f92672">(</span>var ticker<span style="color:#f92672">,</span> <span style="color:#66d9ef">int</span> _<span style="color:#f92672">),</span> Sell<span style="color:#f92672">)</span> <span style="color:#f92672">-&gt;</span> <span style="color:#f92672">...</span>
+</span></span></code></pre></div><h1 id="chapter-8---modularizing-your-java-applications">Chapter 8 - Modularizing Your Java Applications</h1>
+<h2 id="maven-gradle-and-modularization">Maven, Gradle, and Modularization</h2>
+<h2 id="modules-and-the-benefits-of-modularization">Modules and the Benefits of Modularization</h2>
+<ul>
+<li>clearly define the boundaries of subsystems</li>
+<li>thoroughly encapsulate the internals of modules or subsystems</li>
+<li>clarify dependencies at compile time and runtime</li>
+<li>make applications more secure</li>
+<li>easily validate architectural specifications related to dependencies</li>
+<li>provide stricter access control</li>
+<li>create smaller, targeted deployments</li>
+</ul>
+<h2 id="modularized-java">Modularized Java</h2>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">java --list-modules
+</code></pre><pre tabindex="0"><code class="language-terminal" data-lang="terminal">ava.base@24
+java.compiler@24
+java.datatransfer@24
+java.desktop@24
+java.instrument@24
+...
+</code></pre><h2 id="starting-with-a-legazy-application">Starting with a Legazy Application</h2>
+<h2 id="the-space-subproject">The space Subproject</h2>
+<h3 id="creatingmodulesspaceinfov1spacesrcmainjavaspacespacestationjava">creatingmodules/spaceinfov1/space/src/main/java/space/SpaceStation.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f92672">package</span> space
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">SpaceStation</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  SpaceStation <span style="color:#a6e22e">lookup</span><span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="creatingmodulesspaceinfov1spacesrcmainjavaspacespacestationjava-1">creatingmodules/spaceinfov1/space/src/main/java/space/SpaceStation.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f92672">package</span> space<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> record <span style="color:#a6e22e">SpaceStationInfo</span><span style="color:#f92672">(</span>Location location<span style="color:#f92672">,</span> List<span style="color:#f92672">&lt;</span>String<span style="color:#f92672">&gt;</span> occupants<span style="color:#f92672">)</span> <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><h3 id="creatingmodulesspaceinfov1spacesrcmainjavaspacelocationjava">creatingmodules/spaceinfov1/space/src/main/java/space/Location.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f92672">package</span> space<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> record <span style="color:#a6e22e">Location</span><span style="color:#f92672">(</span><span style="color:#66d9ef">double</span> latitude<span style="color:#f92672">,</span> <span style="color:#66d9ef">double</span> longitude<span style="color:#f92672">)</span> <span style="color:#f92672">{}</span>
+</span></span></code></pre></div><h2 id="the-iss-subproject">The iss Subproject</h2>
+<h3 id="creatingmodulesspaceinfov1isssrcmainjavaississspacestationjava">creatingmodules/spaceinfov1/iss/src/main/java/iss/ISSSpaceStation.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f92672">package</span> iss<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">ISSSpaceStation</span> <span style="color:#66d9ef">implements</span> SpaceStation <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> SpaceStationInfo <span style="color:#a6e22e">lookup</span><span style="color:#f92672">()</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">new</span> SpaceStation<span style="color:#f92672">(</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">new</span> ISSLocation<span style="color:#f92672">().</span><span style="color:#a6e22e">lookupLocation</span><span style="color:#f92672">(),</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">new</span> ISSPeople<span style="color:#f92672">().</span><span style="color:#a6e22e">lookupPeople</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="creatingmodulesspaceinfov1isssrcmainjavaisslocationisslocationjava">creatingmodules/spaceinfov1/iss/src/main/java/iss/location/ISSLocation.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f92672">package</span> iss.location<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">ISSLocation</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> Location <span style="color:#a6e22e">lookupLocation</span><span style="color:#f92672">()</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">//gets raw data from the iss-now URL and parses the JSON response
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#75715e">//Please view the code from the book website for full listing
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#75715e">//...
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h3 id="creatingmodulesspaceinfov1isssrcmainjavaisslocationisspeoplejava">creatingmodules/spaceinfov1/iss/src/main/java/iss/location/ISSPeople.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f92672">package</span> iss.people<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">ISSPeople</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> List<span style="color:#f92672">&lt;</span>String<span style="color:#f92672">&gt;</span> <span style="color:#a6e22e">lookupPeople</span><span style="color:#f92672">()</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">//gets raw data from the astros URL and parses the JSON response
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#75715e">//Please view the code from the book website for full listin
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#75715e">//...
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="the-spaceclient-subproject">The spaceclient Subproject</h2>
+<h3 id="creatingmodulesspaceinfov1spaceclientsrcmainjavaspaceclientspaceclientjava">creatingmodules/spaceinfov1/spaceclient/src/main/java/spaceclient/SpaceClient.java</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f92672">package</span> spaceclient<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">SpaceClient</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">void</span> <span style="color:#a6e22e">main</span><span style="color:#f92672">(</span>String<span style="color:#f92672">[]</span> args<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Please enter the space station you&#39;re interested in: &#34;</span><span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">try</span><span style="color:#f92672">(</span>var scanner <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Scanner<span style="color:#f92672">(</span>System<span style="color:#f92672">.</span><span style="color:#a6e22e">in</span><span style="color:#f92672">))</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      var spaceStationName <span style="color:#f92672">=</span> scanner<span style="color:#f92672">.</span><span style="color:#a6e22e">nextLine</span><span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">if</span><span style="color:#f92672">(!</span>spaceStationName<span style="color:#f92672">.</span><span style="color:#a6e22e">equals</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;ISS&#34;</span><span style="color:#f92672">))</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>        System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Space station with name %s not found&#34;</span><span style="color:#f92672">.</span> formatted<span style="color:#f92672">(</span>spaceStationName<span style="color:#f92672">))</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">}</span> <span style="color:#66d9ef">else</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>        var issLocation <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> ISSLocation<span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span>        var location <span style="color:#f92672">=</span> issLocation<span style="color:#f92672">.</span><span style="color:#a6e22e">lookupLocation</span><span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span>        System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;Current latitude and longitud of %s: (%g, %g)&#34;</span>
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">.</span><span style="color:#a6e22e">formatted</span><span style="color:#f92672">(</span>spaceStationName<span style="color:#f92672">,</span>
+</span></span><span style="display:flex;"><span>              location<span style="color:#f92672">.</span><span style="color:#a6e22e">latitude</span><span style="color:#f92672">(),</span>
+</span></span><span style="display:flex;"><span>              location<span style="color:#f92672">.</span><span style="color:#a6e22e">longitud</span><span style="color:#f92672">())</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">);</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>        System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Current occupants of %s: %s&#34;</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">.</span><span style="color:#a6e22e">formatted</span><span style="color:#f92672">(</span>spaceStationName<span style="color:#f92672">,</span> String<span style="color:#f92672">.</span><span style="color:#a6e22e">join</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;, &#34;</span><span style="color:#f92672">,</span> occupants<span style="color:#f92672">)));</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span> <span style="color:#66d9ef">catch</span><span style="color:#f92672">(</span>Exception ex<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>ex<span style="color:#f92672">.</span><span style="color:#a6e22e">getMessage</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="building-and-running-the-legacy-code">Building and Running the Legacy Code</h2>
+<h3 id="creatingmodulesspaceinfov1runsh">creatingmodules/spaceinfov1/run.sh</h3>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">mvn package
+mvn dependency:copy-dependencies
+
+export DEPDIR=spaceclient/target/dependency
+export DEPENDENCIES=$DEPDIR/space-1.0.jar:$DEPDIR/iss-1.0.jar:\
+$DEPDIR/jackson-annotations-2.6.0.jar:$DEPDIR/jackson-databind-2.6.7.jar:\
+$DEPDIR/jackson-core-2.6.7.jar
+
+java -classpath spaceclient/target/spaceclient-1.0.jar:$DEPENDENCIES\
+  spaceclient.SpaceClient
+</code></pre><pre tabindex="0"><code class="language-terminal" data-lang="terminal">Please enter the space station you&#39;re interested in:
+ISS
+Current latitude and longitude of ISS: (-22.6616, 159.263)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+  Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+  Jeanette Epps, Alexander Grebenkin, Butch Wilmore,
+  Sunita Williams
+</code></pre><h2 id="perils-of-the-existing-design">Perils of the Existing Design</h2>
+<h2 id="modularizing-the-space-station-application">Modularizing the Space Station Application</h2>
+<h2 id="modularizing-the-space-subproject">Modularizing the space Subproject</h2>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">.
+|____iss
+| |____...
+|____pom.xml
+|____run.sh
+|____spaceclient
+| |____...
+|____space
+| |____pom.xml
+| |____src
+| | |____test
+| | | |____...
+| | |____main
+| | | |____java
+| | | | |____module-info.java
+| | | | |____space
+| | | | | |____Location.java
+
+| | | | | |____SpaceStationInfo.java
+| | | | | |____SpaceStation.java
+</code></pre><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>module space<span style="color:#f92672">.</span><span style="color:#a6e22e">base</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  exports space<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="modularizing-the-iss-subproject">Modularizing the iss Subproject</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>module iss<span style="color:#f92672">.</span><span style="color:#a6e22e">info</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  export iss<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  requires space<span style="color:#f92672">.</span><span style="color:#a6e22e">base</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  requires jackson<span style="color:#f92672">.</span><span style="color:#a6e22e">databind</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="modularizing-the-spaceclient-subproject">Modularizing the spaceclient Subproject</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>module space<span style="color:#f92672">.</span><span style="color:#a6e22e">client</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  requires space<span style="color:#f92672">.</span><span style="color:#a6e22e">base</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  requires iss<span style="color:#f92672">.</span><span style="color:#a6e22e">info</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">...
+[ERROR] COMPILATION ERROR :
+[INFO] -------------------------------------------------------------
+[ERROR] .../SpaceClient.java:[4,11] package iss.location is not visible
+(package iss.location is declared in module iss.info,
+which does not export it)
+[ERROR] .../SpaceClient.java:[5,11] package iss.people is not visible
+(package iss.people is declared in module iss.info,
+which does not export it)
+[INFO] 2 errors
+...
+</code></pre><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">SpaceClient</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">main</span><span style="color:#f92672">(</span>String<span style="color:#f92672">[]</span> args<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>    System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">priintln</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Please enter the space station you&#39;re interested in: &#34;</span><span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">try</span><span style="color:#f92672">(</span>var scanner <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Scanner<span style="color:#f92672">(</span>System<span style="color:#f92672">.</span><span style="color:#a6e22e">in</span><span style="color:#f92672">))</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      var spaceStationName <span style="color:#f92672">=</span> scanner<span style="color:#f92672">.</span><span style="color:#a6e22e">nextLine</span><span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">if</span><span style="color:#f92672">(!</span>spaceStationName<span style="color:#f92672">.</span><span style="color:#a6e22e">equals</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;ISS&#34;</span><span style="color:#f92672">))</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>        System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Space station with name %s not found&#34;</span><span style="color:#f92672">.</span><span style="color:#a6e22e">formatted</span><span style="color:#f92672">(</span>spaceStationName<span style="color:#f92672">));</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">}</span> <span style="color:#66d9ef">else</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>        var spaceStation <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> ISSSpaceStation<span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span>        var spaceStationInfo <span style="color:#f92672">=</span> spaceStation<span style="color:#f92672">.</span><span style="color:#a6e22e">lookup</span><span style="color:#f92672">();</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>        System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;Current latitude and longitud of %s: (%g, %g)&#34;</span><span style="color:#f92672">.</span><span style="color:#a6e22e">formatted</span><span style="color:#f92672">(</span>
+</span></span><span style="display:flex;"><span>          spaceStationName<span style="color:#f92672">,</span>
+</span></span><span style="display:flex;"><span>          spaceStationInfo<span style="color:#f92672">.</span><span style="color:#a6e22e">location</span><span style="color:#f92672">().</span><span style="color:#a6e22e">latitude</span><span style="color:#f92672">(),</span>
+</span></span><span style="display:flex;"><span>          spaceStationInfo<span style="color:#f92672">.</span><span style="color:#a6e22e">location</span><span style="color:#f92672">().</span><span style="color:#a6e22e">longitude</span><span style="color:#f92672">()));</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>        System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;Current occupants of %s: %s&#34;</span><span style="color:#f92672">.</span><span style="color:#a6e22e">formatted</span><span style="color:#f92672">(</span>
+</span></span><span style="display:flex;"><span>          spaceStationName<span style="color:#f92672">,</span> String<span style="color:#f92672">.</span><span style="color:#a6e22e">join</span><span style="color:#f92672">(</span><span style="color:#e6db74">&#34;, &#34;</span><span style="color:#f92672">,</span> spaceStationInfo<span style="color:#f92672">.</span><span style="color:#a6e22e">occupants</span><span style="color:#f92672">())));</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span> <span style="color:#66d9ef">catch</span><span style="color:#f92672">(</span>Exception ex<span style="color:#f92672">)</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      System<span style="color:#f92672">.</span><span style="color:#a6e22e">out</span><span style="color:#f92672">.</span><span style="color:#a6e22e">println</span><span style="color:#f92672">(</span>ex<span style="color:#f92672">.</span><span style="color:#a6e22e">getMessage</span><span style="color:#f92672">());</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><pre tabindex="0"><code class="language-terminal" data-lang="terminal">Please enter the space station you&#39;re interested in:
+ISS
+Current latitude and longitude of ISS: (-7.41650, 171.346)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+  Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+  Jeanette Epps, Alexander Grebenkin, Butch Wilmore, Sunita Williams
+</code></pre><h2 id="architectural-constraints-promoted-by-modules">Architectural Constraints Promoted by Modules</h2>
+<h1 id="chapter-9---working-with-modules">Chapter 9 - Working with Modules</h1>
+<h2 id="exploring-the-module-metadata">Exploring the Module Metadata</h2>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">&gt; jar -d -f jackson-annotations-2.6.0.jar
+</code></pre><pre tabindex="0"><code class="language-terminal" data-lang="terminal">No module descriptor found. Derived automatic module.
+
+jackson.annotations@2.6.0 automatic
+requires java.base mandated
+contains com.fasterxml.jackson.annotation
+</code></pre><pre tabindex="0"><code class="language-terminal" data-lang="terminal">&gt; jar -d -f iss-1.0.jar
+</code></pre><pre tabindex="0"><code class="language-terminal" data-lang="terminal">iss.info jar:file:...target/dependency/iss-1.0.jar!/module-info.class
+exports iss
+requires jackson.databind
+requires java.base mandated
+requires space.base
+</code></pre><h2 id="defininf-apis-in-a-modular-way">Defininf APIs in a Modular Way</h2>
+<h2 id="using-transitive-for-exposing-third-party-types">Using Transitive for Exposing Third-Party Types</h2>
+<p>Here&rsquo;s the module descriptor for the iss.info module:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>module iss<span style="color:#f92672">.</span><span style="color:#a6e22e">info</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  export iss<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  requires space<span style="color:#f92672">.</span><span style="color:#a6e22e">base</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  requires jackson<span style="color:#f92672">.</span><span style="color:#a6e22e">databind</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><p>And, here&rsquo;s the module descriptor for the space.client module:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>module space<span style="color:#f92672">.</span><span style="color:#a6e22e">client</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  requires<span style="color:#f92672">.</span><span style="color:#a6e22e">space</span><span style="color:#f92672">.</span><span style="color:#a6e22e">base</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  requires iss<span style="color:#f92672">.</span><span style="color:#a6e22e">info</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><p>Remove the unnecessary burden:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>module iss<span style="color:#f92672">.</span><span style="color:#a6e22e">info</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  export iss<span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  requires transitive space<span style="color:#f92672">.</span><span style="color:#a6e22e">base</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span>  requires jackson<span style="color:#f92672">.</span><span style="color:#a6e22e">databind</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>module space<span style="color:#f92672">.</span><span style="color:#a6e22e">client</span> <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  requires iss<span style="color:#f92672">.</span><span style="color:#a6e22e">info</span><span style="color:#f92672">;</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="using-transitive-when-refactoring-a-module">Using Transitive When Refactoring a Module</h2>
+<h2 id="targeted-linking-using-jlink">Targeted Linking Using jlink</h2>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">&lt;launcher&gt;spaceclientapp=space.client/spaceclient.SpaceClient&lt;/launcher&gt;
+</code></pre><h3 id="multiplemodulesspaceinfov5runsh">multiplemodules/spaceinfov5/run.sh</h3>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">mvn package
+
+contents of mod-jlink/target/maven-jlink/default
+bin conf include legal lib release
+contents of mod-jlink/target/maven-jlink/default/bin
+java keytool spaceclientapp
+</code></pre><h3 id="multiplemodulesspaceinfov5runsh-1">multiplemodules/spaceinfov5/run.sh</h3>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">echo &#34;number of modules in the JRE java&#34;
+java --list-modules | wc -l
+</code></pre><p>The output shows the number of modules that are part of the JDK</p>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">number of modules in the JRE java
+    69
+</code></pre><h3 id="multiplemodulesspaceinfov5runsh-2">multiplemodules/spaceinfov5/run.sh</h3>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">echo &#34;number of modules in our precious little java&#34;
+mod-jlink/target/maven-jlink/default/bin/java --list-modules | wc -l
+</code></pre><p>The output of the prevoius command is show here:</p>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">number of modules in our precious little java
+    8
+</code></pre><h3 id="multiplemodulesspaceinfov5runsh-3">multiplemodules/spaceinfov5/run.sh</h3>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">echo &#34;modules in our precious little java&#34;
+mod-jlink/target/maven-jlink/default/bin/java --list-modules
+</code></pre><p>Let&rsquo;s take a look at the output:</p>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">modules in our precious little java
+com.fasterxml.jackson.annotation@2.18.2
+com.fasterxml.jackson.core@2.18.2
+com.fasterxml.jackson.databind@2.18.2
+iss.info
+java.base@24
+java.logging@24
+space.base
+space.client
+</code></pre><h3 id="multiplemodulesspaceinfov5runsh-4">multiplemodules/spaceinfov5/run.sh</h3>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">echo &#34;Running the targeted java&#34;
+mod-jlink/target/maven-jlink/default/bin/java \
+    -m space.client/spaceclient.SpaceClient
+</code></pre><p>We specify the module name and the main class name that we want to execute. The result of the execution is shown next:</p>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">Running the targeted java
+Please enter the space station you&#39;re interested in:
+ISS
+Current latitude and longitude of ISS: (50.7912, -112.560)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+    Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+    Jeanette Epps, Alexander Grebenkin, Butch Wilmore,
+    Sunita Williams
+</code></pre><h3 id="multiplemodulesspaceinfov5runsh-5">multiplemodules/spaceinfov5/run.sh</h3>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">echo &#34;Running the launcher&#34;
+mod-jlink/target/maven-jlink/default/bin/spaceclientapp
+</code></pre><p>The output from this easier option to execute is shown next:</p>
+<pre tabindex="0"><code class="language-terminal" data-lang="terminal">Running the launcher
+Please enter the space station you&#39;re interested in:
+ISS
+Current latitude and longitude of ISS: (50.8094, -112.415)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+    Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+    Jeanette Epps, Alexander Grebenkin, Butch Wilmore,
+    Sunita Williams
+</code></pre></section>
 
   
   
